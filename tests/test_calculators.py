@@ -55,7 +55,23 @@ def test_calculate_subtotal_rejects_zero_quantity():
 
     print(exc_info.value)  
 
-        
+
+
+def test_calculate_discount_accepts_zero_percent():
+    discount = calculate_discount(subtotal=100000, discount_percentage=0)
+
+    assert discount == 0
+   
+
+def test_calculate_discount_accepts_one_hundred_percent ():
+    discount = calculate_discount(subtotal=100000, discount_percentage=100)
+
+    assert discount == 100000
+
+def test_calculate_discount_rejects_percentage_below_zero ():
+    with pytest.raises(ValueError):
+        calculate_discount(subtotal=100000, discount_percentage=-10)
+
 
 
 
