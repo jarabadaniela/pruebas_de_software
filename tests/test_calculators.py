@@ -71,7 +71,6 @@ def test_calculate_discount_accepts_one_hundred_percent ():
 def test_calculate_discount_rejects_percentage_below_zero ():
     with pytest.raises(ValueError):
         calculate_discount(subtotal=100000, discount_percentage=-10)
-
-
-
-
+        
+        
+        

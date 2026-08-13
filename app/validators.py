@@ -51,4 +51,3 @@ def validate_reservation_time(reservation_time: time) -> time:
             f"Reservation time must be between {OPENING_TIME.strftime('%I:%M %p')} and {CLOSING_TIME.strftime('%I:%M %p')}."
         )
     return reservation_time
-
